@@ -1,0 +1,45 @@
+#pragma code_page(65001)
+#include "resource.h"
+
+IDR_MAINMENU MENU
+BEGIN
+    POPUP "&Цели"
+    BEGIN
+        MENUITEM "&Добавить запись (email)...",      ID_MENU_ADD
+        MENUITEM "И&нкремент счётчика (ID)...",      ID_MENU_INCREMENT
+        MENUITEM "&Удалить запись (ID)...",           ID_MENU_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "&Полная очистка базы",             ID_MENU_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "Вы&ход",                           ID_MENU_EXIT
+    END
+    POPUP "&Шаблоны"
+    BEGIN
+        MENUITEM "&Apple ID...",                     ID_MENU_APPLE
+        MENUITEM "&Bank",                            ID_MENU_BANK
+    END
+    POPUP "&Отчёт"
+    BEGIN
+        MENUITEM "&Экспорт в TXT",                   ID_MENU_EXPORT
+    END
+END
+
+IDD_EMAIL DIALOGEX 0, 0, 210, 60
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT       "Email:", IDC_STATIC, 8, 12, 30, 10
+    EDITTEXT    IDC_INPUT, 42, 10, 160, 13, ES_AUTOHSCROLL
+    DEFPUSHBUTTON "OK",     IDOK,     100, 36, 50, 14
+    PUSHBUTTON    "Отмена", IDCANCEL, 154, 36, 48, 14
+END
+
+IDD_BYID DIALOGEX 0, 0, 180, 60
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT       "ID:", IDC_STATIC, 8, 12, 20, 10
+    EDITTEXT    IDC_INPUT, 32, 10, 80, 13, ES_AUTOHSCROLL
+    DEFPUSHBUTTON "OK",     IDOK,     72, 36, 48, 14
+    PUSHBUTTON    "Отмена", IDCANCEL, 124, 36, 48, 14
+END

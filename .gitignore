@@ -1,0 +1,20 @@
+# Build artifacts
+*.o
+*.obj
+*.res
+
+# Database (runtime)
+*.db
+
+# Generated files
+trap_apple.html
+report.txt
+sqlite3.c
+
+# macOS
+.DS_Store
+program
+program.dSYM/
+
+# IDE
+.omc/
